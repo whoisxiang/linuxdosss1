@@ -6,7 +6,7 @@ Linux 环境安装指南
   sudo apt update
   sudo apt install python3 python3-pip python3-tk
 
-  # CentOS/RHEL
+  # CentOS/RHEL 1
   sudo yum install python3 python3-pip python3-tkinter
 
   # Arch Linux
